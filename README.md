@@ -84,7 +84,8 @@ O arquivo aparenta utilizar os seguintes recursos do Excel:
 1. Acesse o arquivo desse repositório;
 2. Acesso a planilha "dashborad";
 3. Escolha o peridodesdejado entre Annual, Monthly e Quarterly .
-4. Caso queira escolher mais de um período, utilize o icone "seleção múltilha"![Ex](image.png)
+4. Caso queira escolher mais de um período, utilize o icone "seleção múltilha"!<img width="210" height="66" alt="Exemplo" src="https://github.com/user-attachments/assets/60cca59d-21ca-483f-8471-045e4bad4a2a" />
+
 5. O gráficos desá atualizado a cada filtros escolhido no dashboard.
 
 ---
